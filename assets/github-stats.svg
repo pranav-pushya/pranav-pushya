@@ -1,0 +1,49 @@
+<svg viewBox="0 0 468 195" width="468" height="195" xmlns="http://www.w3.org/2000/svg"
+     role="img" aria-label="Pranav Pushya GitHub Stats">
+  <title>Pranav Pushya — GitHub Telemetry</title>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700;800&amp;display=swap');
+      text { font-family: 'JetBrains Mono', -apple-system, BlinkMacSystemFont, monospace; }
+    </style>
+    <linearGradient id="rankGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#55e5ed"/><stop offset="100%" stop-color="#a692ff"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="467" height="194" rx="12" fill="#0b1326" stroke="#26344c" stroke-width="1.2"/>
+  <text x="22" y="31" font-size="14" font-weight="800" fill="#55e5ed" letter-spacing="0.4">PRANAV PUSHYA // STATS</text>
+  <circle cx="436" cy="26" r="4" fill="#22c55e">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <line x1="22" y1="44" x2="446" y2="44" stroke="#1b2942" stroke-width="1"/>
+
+  <!-- Left Metrics -->
+  <g font-size="12.5">
+    <circle cx="28" cy="70" r="3.5" fill="#55e5ed"/>
+    <text x="42" y="74" fill="#aab8ce">Total Contributions (1Y):</text>
+    <text x="305" y="74" text-anchor="end" fill="#f0f5ff" font-weight="700">785</text>
+
+    <circle cx="28" cy="100" r="3.5" fill="#a692ff"/>
+    <text x="42" y="104" fill="#aab8ce">Active Coding Days (1Y):</text>
+    <text x="305" y="104" text-anchor="end" fill="#f0f5ff" font-weight="700">109 days</text>
+
+    <circle cx="28" cy="130" r="3.5" fill="#22c55e"/>
+    <text x="42" y="134" fill="#aab8ce">Public Repositories:</text>
+    <text x="305" y="134" text-anchor="end" fill="#f0f5ff" font-weight="700">33</text>
+
+    <circle cx="28" cy="160" r="3.5" fill="#eab308"/>
+    <text x="42" y="164" fill="#aab8ce">Stars / Followers:</text>
+    <text x="305" y="164" text-anchor="end" fill="#f0f5ff" font-weight="700">5 ★ · 7</text>
+  </g>
+
+  <!-- Right Rank Gauge -->
+  <g transform="translate(388, 114)">
+    <circle r="42" fill="#070d1b" stroke="#1d2c44" stroke-width="6"/>
+    <circle r="42" fill="none" stroke="url(#rankGrad)" stroke-width="6" stroke-dasharray="210 60" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <text x="0" y="6" text-anchor="middle" font-size="24" font-weight="800" fill="#f0f5ff">S</text>
+    <text x="0" y="24" text-anchor="middle" font-size="8.5" fill="#55e5ed" letter-spacing="1">RANK</text>
+  </g>
+</svg>

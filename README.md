@@ -107,12 +107,14 @@
 
 ![Live EKG Repository Commit Pulse](assets/ekg-telemetry.svg)
 
-[![Pranav's GitHub Stats](https://github-readme-stats.vercel.app/api?username=pranav-pushya&show_icons=true&bg_color=0b1326&border_color=26344c&title_color=55e5ed&text_color=aab8ce&icon_color=a692ff&rank_icon=github)](https://github.com/pranav-pushya)
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=pranav-pushya&background=0b1326&border=26344c&stroke=55e5ed&ring=55e5ed&fire=55e5ed&currStreakNum=f0f5ff&sideNums=f0f5ff&currStreakLabel=55e5ed&sideLabels=aab8ce&dates=64748b)](https://github.com/pranav-pushya)
+<p align="center">
+  <a href="https://github.com/pranav-pushya"><img src="assets/github-stats.svg" width="49%" alt="Pranav's GitHub Stats" /></a>
+  <a href="https://github.com/pranav-pushya"><img src="assets/github-streak.svg" width="49%" alt="Pranav's GitHub Streak" /></a>
+</p>
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pranav-pushya&layout=compact&bg_color=0b1326&border_color=26344c&title_color=55e5ed&text_color=aab8ce)](https://github.com/pranav-pushya)
+[![Top Langs](assets/top-langs.svg)](https://github.com/pranav-pushya)
 
-[![Pranav's Contribution Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=pranav-pushya&bg_color=0b1326&color=55e5ed&line=a692ff&point=f0f5ff&area=true&hide_border=false)](https://github.com/pranav-pushya)
+[![Pranav's Contribution Activity Graph](assets/activity-graph.svg)](https://github.com/pranav-pushya)
 
 </div>
 

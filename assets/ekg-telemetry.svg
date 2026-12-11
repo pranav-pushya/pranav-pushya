@@ -22,7 +22,7 @@
     ⚡ REPOSITORY PULSE // ECG COMMIT TELEMETRY
   </text>
   <text x="940" y="24" text-anchor="end" font-size="11" font-weight="700" fill="#22c55e">
-    ● 30 PUBLIC REPOS · ACTIVE PIPELINE
+    ● 33 PUBLIC REPOS · ACTIVE PIPELINE
   </text>
 
   <line x1="20" y1="74" x2="940" y2="74" stroke="#162236" stroke-dasharray="4 4"/>
