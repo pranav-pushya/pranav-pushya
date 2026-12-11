@@ -15,7 +15,7 @@
   <line x1="312" y1="28" x2="312" y2="167" stroke="#26344c" stroke-width="1.2"/>
 
   <!-- Left: Total Contributions -->
-  <text x="78" y="84" text-anchor="middle" font-size="28" font-weight="800" fill="#f0f5ff">785</text>
+  <text x="78" y="84" text-anchor="middle" font-size="28" font-weight="800" fill="#f0f5ff">786</text>
   <text x="78" y="114" text-anchor="middle" font-size="11.5" font-weight="600" fill="#aab8ce">Total Contributions</text>
   <text x="78" y="146" text-anchor="middle" font-size="9.5" fill="#64748b">Dec 7, 2025 – Present</text>
 

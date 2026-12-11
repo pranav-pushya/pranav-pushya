@@ -22,15 +22,15 @@
   <g font-size="12.5">
     <circle cx="28" cy="70" r="3.5" fill="#55e5ed"/>
     <text x="42" y="74" fill="#aab8ce">Total Contributions (1Y):</text>
-    <text x="305" y="74" text-anchor="end" fill="#f0f5ff" font-weight="700">785</text>
+    <text x="305" y="74" text-anchor="end" fill="#f0f5ff" font-weight="700">786</text>
 
     <circle cx="28" cy="100" r="3.5" fill="#a692ff"/>
-    <text x="42" y="104" fill="#aab8ce">Active Coding Days (1Y):</text>
-    <text x="305" y="104" text-anchor="end" fill="#f0f5ff" font-weight="700">109 days</text>
+    <text x="42" y="104" fill="#aab8ce">Commits (1Y):</text>
+    <text x="305" y="104" text-anchor="end" fill="#f0f5ff" font-weight="700">731</text>
 
     <circle cx="28" cy="130" r="3.5" fill="#22c55e"/>
     <text x="42" y="134" fill="#aab8ce">Public Repositories:</text>
-    <text x="305" y="134" text-anchor="end" fill="#f0f5ff" font-weight="700">33</text>
+    <text x="305" y="134" text-anchor="end" fill="#f0f5ff" font-weight="700">32</text>
 
     <circle cx="28" cy="160" r="3.5" fill="#eab308"/>
     <text x="42" y="164" fill="#aab8ce">Stars / Followers:</text>
