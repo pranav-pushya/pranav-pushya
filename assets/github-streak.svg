@@ -15,7 +15,7 @@
   <line x1="312" y1="28" x2="312" y2="167" stroke="#26344c" stroke-width="1.2"/>
 
   <!-- Left: Total Contributions -->
-  <text x="78" y="84" text-anchor="middle" font-size="28" font-weight="800" fill="#f0f5ff">786</text>
+  <text x="78" y="84" text-anchor="middle" font-size="28" font-weight="800" fill="#f0f5ff">789</text>
   <text x="78" y="114" text-anchor="middle" font-size="11.5" font-weight="600" fill="#aab8ce">Total Contributions</text>
   <text x="78" y="146" text-anchor="middle" font-size="9.5" fill="#64748b">Dec 7, 2025 – Present</text>
 
@@ -27,10 +27,10 @@
     </circle>
     <circle cx="0" cy="-38" r="6" fill="#0b1326"/>
     <path d="M0 -45 C3 -41 4 -38 2 -35 C1 -34 -1 -34 -2 -35 C-4 -38 -3 -41 0 -45 Z" fill="#55e5ed"/>
-    <text x="0" y="9" text-anchor="middle" font-size="28" font-weight="800" fill="#f0f5ff">3</text>
+    <text x="0" y="9" text-anchor="middle" font-size="28" font-weight="800" fill="#f0f5ff">4</text>
   </g>
   <text x="234" y="132" text-anchor="middle" font-size="12" font-weight="700" fill="#55e5ed">Current Streak</text>
-  <text x="234" y="156" text-anchor="middle" font-size="10" fill="#64748b">Dec 9 – Dec 11</text>
+  <text x="234" y="156" text-anchor="middle" font-size="10" fill="#64748b">Dec 9 – Dec 12</text>
 
   <!-- Right: Longest Streak -->
   <text x="390" y="84" text-anchor="middle" font-size="28" font-weight="800" fill="#f0f5ff">15</text>
