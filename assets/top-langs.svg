@@ -21,7 +21,7 @@
   <text x="924" y="34" text-anchor="end" font-size="11" fill="#8d9eb8">32 PUBLIC REPOSITORIES</text>
 
   <g clip-path="url(#langBarClip)">
-    <rect x="22.00" y="58" width="415.72" height="10" fill="#f1e05a"/><rect x="437.72" y="58" width="250.34" height="10" fill="#e34f26"/><rect x="688.06" y="58" width="110.11" height="10" fill="#663399"/><rect x="798.17" y="58" width="92.06" height="10" fill="#3572A5"/><rect x="890.24" y="58" width="23.05" height="10" fill="#3178c6"/><rect x="913.29" y="58" width="10.71" height="10" fill="#8b949e"/>
+    <rect x="22.00" y="58" width="416.45" height="10" fill="#f1e05a"/><rect x="438.45" y="58" width="249.96" height="10" fill="#e34f26"/><rect x="688.42" y="58" width="109.95" height="10" fill="#663399"/><rect x="798.36" y="58" width="91.92" height="10" fill="#3572A5"/><rect x="890.29" y="58" width="23.02" height="10" fill="#3178c6"/><rect x="913.30" y="58" width="10.70" height="10" fill="#8b949e"/>
     <rect x="0" y="58" width="120" height="10" fill="url(#langShimmer)">
       <animate attributeName="x" values="-120;960" dur="3.6s" repeatCount="indefinite"/>
     </rect>
@@ -29,9 +29,9 @@
 
   
     <circle cx="24" cy="94" r="5" fill="#f1e05a"/>
-    <text x="38" y="98" font-size="12" fill="#f0f5ff" font-weight="600">JavaScript <tspan fill="#8d9eb8" font-weight="400">46.1%</tspan></text>
+    <text x="38" y="98" font-size="12" fill="#f0f5ff" font-weight="600">JavaScript <tspan fill="#8d9eb8" font-weight="400">46.2%</tspan></text>
     <circle cx="329" cy="94" r="5" fill="#e34f26"/>
-    <text x="343" y="98" font-size="12" fill="#f0f5ff" font-weight="600">HTML <tspan fill="#8d9eb8" font-weight="400">27.8%</tspan></text>
+    <text x="343" y="98" font-size="12" fill="#f0f5ff" font-weight="600">HTML <tspan fill="#8d9eb8" font-weight="400">27.7%</tspan></text>
     <circle cx="634" cy="94" r="5" fill="#663399"/>
     <text x="648" y="98" font-size="12" fill="#f0f5ff" font-weight="600">CSS <tspan fill="#8d9eb8" font-weight="400">12.2%</tspan></text>
     <circle cx="24" cy="122" r="5" fill="#3572A5"/>
