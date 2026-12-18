@@ -21,7 +21,7 @@
   <text x="924" y="34" text-anchor="end" font-size="11" fill="#8d9eb8">32 PUBLIC REPOSITORIES</text>
 
   <g clip-path="url(#langBarClip)">
-    <rect x="22.00" y="58" width="416.45" height="10" fill="#f1e05a"/><rect x="438.45" y="58" width="249.96" height="10" fill="#e34f26"/><rect x="688.42" y="58" width="109.95" height="10" fill="#663399"/><rect x="798.36" y="58" width="91.92" height="10" fill="#3572A5"/><rect x="890.29" y="58" width="23.02" height="10" fill="#3178c6"/><rect x="913.30" y="58" width="10.70" height="10" fill="#8b949e"/>
+    <rect x="22.00" y="58" width="416.38" height="10" fill="#f1e05a"/><rect x="438.38" y="58" width="250.00" height="10" fill="#e34f26"/><rect x="688.38" y="58" width="109.96" height="10" fill="#663399"/><rect x="798.34" y="58" width="91.94" height="10" fill="#3572A5"/><rect x="890.28" y="58" width="23.02" height="10" fill="#3178c6"/><rect x="913.30" y="58" width="10.70" height="10" fill="#8b949e"/>
     <rect x="0" y="58" width="120" height="10" fill="url(#langShimmer)">
       <animate attributeName="x" values="-120;960" dur="3.6s" repeatCount="indefinite"/>
     </rect>
